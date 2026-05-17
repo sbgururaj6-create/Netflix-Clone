@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: "Roboto", "Helvetica Neue", "Segoe UI", Ubuntu, sans-serif;
+}
+
+.main {
+
+    background-image: url("img/bg.jpg");
+    background-position: center center;
+    background-size: (1200, 100vw);
+    background-repeat: no-repeat;
+    height: 80vh;
+    position: relative;
+
+}
+
+.main .box {
+    height: 80vh;
+    width: 100%;
+    opacity: 0.7;
+    position: absolute;
+    top: 0;
+    background-color: black;
+
+
+}
+
+nav {
+    max-width: 80vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: auto;
+    height: 62px;
+
+}
+
+nav img {
+    color: red;
+    width: 114px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    font-family: "Roboto", sans-serif;
+    display: flex;
+    height: 100%-62px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    gap: 23px;
+
+}
+
+.hero> :nth-child(1) {
+
+    font-size: 56px;
+    font-weight: 900;
+
+
+}
+
+.hero> :nth-child(2) {
+
+
+    font-size: 20px;
+    font-weight: 500;
+
+}
+
+.hero> :nth-child(3) {
+
+
+    font-size: 16px;
+    font-weight: 400;
+
+}
+
+.seperation {
+
+    height: 11px;
+    background-color: grey;
+}
+
+.btn {
+
+    padding: 3px 8px;
+    font-weight: bold;
+    background-color: white;
+}
+
+.RED-B {
+
+
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    font-size: 21px;
+    border-radius: 7px;
+
+}
+
+.RED-SM {
+
+
+    background-color: red;
+    color: white;
+}
+
+.main input {
+
+     padding: 15px 150px 12px 12px;
+    font-size: 12px;
+    font-weight: 900;
+    border-radius: 7px;
+    background-color: rgba(23, 23, 23, 0);
+    color: white;
+
+}
+
+.hero-buttons{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+}
